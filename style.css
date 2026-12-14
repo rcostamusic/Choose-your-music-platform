@@ -8,7 +8,7 @@
 
 /* CONFIGURAÇÕES GERAIS */
 body {
-    background-color: #F2EFE8;
+    background-color: #FFFFFF;
     color: #29251F;
     font-family: 'Georgia', serif;
     min-height: 100vh;
@@ -84,7 +84,7 @@ body {
 /* INTERAÇÃO */
 .platform-button:hover {
     background-color: #29251F;
-    color: #F2EFE8;
+    color: #FFFFFF;
     border-color: #29251F;
 }
 
