@@ -1,0 +1,116 @@
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* CONFIGURAÇÕES GERAIS */
+body {
+    background-color: #F2EFE8;
+    color: #29251F;
+    font-family: 'Georgia', serif;
+    min-height: 100vh;
+}
+
+/* ESTRUTURA PRINCIPAL */
+.artist-page {
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 24px;
+}
+
+/* CABEÇALHO */
+.artist-header {
+    text-align: center;
+    margin-bottom: 48px;
+}
+
+/* NOME DO ARTISTA */
+.artist-name {
+    font-size: clamp(42px, 12vw, 64px);
+    font-weight: 400;
+    letter-spacing: 5px;
+    line-height: 1.2;
+    color: #29251F;
+}
+
+/* SUBTÍTULO */
+.artist-subtitle {
+    margin-top: 16px;
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    font-weight: 400;
+    letter-spacing: 3px;
+    color: #83796D;
+}
+
+/* BOTÕES DE STREAMING */
+.streaming-platforms {
+    width: 100%;
+    max-width: 360px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* ESTILO DOS BOTÕES */
+.platform-button {
+    width: 100%;
+    min-height: 54px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid #BDB5A9;
+    border-radius: 2px;
+
+    color: #29251F;
+    text-decoration: none;
+
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 1px;
+
+    transition: all 0.3s ease;
+}
+
+/* INTERAÇÃO */
+.platform-button:hover {
+    background-color: #29251F;
+    color: #F2EFE8;
+    border-color: #29251F;
+}
+
+/* MOBILE */
+@media (max-width: 480px) {
+
+    .artist-page {
+        padding: 32px 28px;
+    }
+
+    .artist-header {
+        margin-bottom: 42px;
+    }
+
+    .artist-name {
+        font-size: 48px;
+        letter-spacing: 4px;
+    }
+
+    .streaming-platforms {
+        max-width: 100%;
+        gap: 12px;
+    }
+
+    .platform-button {
+        min-height: 56px;
+    }
+
+}
